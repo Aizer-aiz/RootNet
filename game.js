@@ -64,7 +64,7 @@ class Tree {
             this.energy = Math.min(this.maxEnergy, this.energy + 3.5 * dt);
             carbon += 1.3 * dt;
         } else {
-            this.energy -= 2.6 * dt;
+            this.energy -= 1.3 * dt;
             if (this.energy > 85) {
                 this.growth += 0.045 * dt;
                 if (this.growth >= 1.0) {
@@ -76,7 +76,7 @@ class Tree {
         }
 
         if (this.infected) {
-            const dmg = 7.0 * (1 - this.immunity * 0.75);
+            const dmg = 7.0 * (1 - this.immunity * 3.5);
             this.energy -= dmg * dt;
             if (this.immunity > 0.6 && Math.random() < 0.28 * dt) {
                 this.infected = false;
