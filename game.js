@@ -412,7 +412,7 @@ function draw() {
         ctx.fillText(`Cost: ${cost} Carbon`, mousePos.x + 12, mousePos.y - 10);
     }
 
-    particles.forEach(p => p.draw());
+        particles.forEach(p => p.draw());
     trees.forEach(t => t.draw());
 }
 
