@@ -2,7 +2,7 @@
 
 > **An interactive browser strategy game where you play as an underground mycorrhizal fungal network—connecting tree roots to share nutrients, transmit chemical pest warnings, and sustain a living forest.**
 
-🔗 **Play Live Demo:** (https://earnest-melba-485c2f.netlify.app)
+🔗 **Play Live Demo:**(https://aizer-aiz.github.io/RootNet/)
 🏆 **Built for:** CrackleHacks 2026 (Theme: *Plants*)
 
 ---
