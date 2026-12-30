@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RootNet — Wood Wide Web Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="ui">
+        <!-- Левая панель: Статистика и Цель -->
+        <div class="panel">
+            <div class="header-row">
+                <h1>🌱 ROOTNET</h1>
+                <span class="mission-badge">GOAL: GROW 6 MOTHER TREES</span>
+            </div>
+            <div class="subtitle">Wood Wide Web • Mycorrhizal Network Simulator</div>
+            <div class="stats">
+                <div class="stat-box">
+                    <span class="stat-label">CARBON</span>
+                    <span id="carbonVal" class="stat-val">120</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">MOTHER TREES</span>
+                    <span id="motherVal" class="stat-val">2 / 6</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">FOREST HEALTH</span>
+                    <span id="healthVal" class="stat-val">100%</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">TIME</span>
+                    <span id="timeVal" class="stat-val">0s</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Центр: Живая подсказка, что делать прямо сейчас -->
+        <div id="liveTip" class="live-tip">
+            💡 <b>TIP:</b> Drag from a <span style="color:#facc15">Yellow Root</span> to a <span style="color:#86efac">Green Root</span> to feed the sapling!
+        </div>
+
+        <!-- Правая панель: Кнопка правил и шпаргалка -->
+        <div class="panel controls-hint">
+            <div class="controls-header">
+                <b>CONTROLS & GUIDE</b>
+                <button id="helpBtn" class="small-btn">? HOW TO PLAY</button>
+            </div>
+            <div class="guide-item"><span class="badge b-cyan">DRAG</span> Connect two underground roots</div>
+            <div class="guide-item"><span class="badge b-green">FEED</span> Big trees feed small saplings</div>
+            <div class="guide-item"><span class="badge b-red">DEFEND</span> Links share pest immunity</div>
+            <div class="hint-sub">Right-click any line to cut & get 50% carbon back.</div>
+        </div>
+    </div>
+
+    <!-- Стартовое и обучающее окно -->
+    <div id="modal">
+        <div class="modal-card">
+            <div class="tag">CRACKLEHACKS 2026 • PLANTS THEME</div>
+            <h2 id="modalTitle">ROOTNET: THE WOOD WIDE WEB</h2>
+            <p id="modalDesc" class="modal-subtitle">
+                In real forests, trees communicate and share food through an underground fungal network called <b>Mycorrhiza</b>. You play as this living network!
+            </p>
+
+            <div id="tutorialGrid" class="tutorial-grid">
+                <div class="tut-card">
+                    <div class="tut-icon">🕸️</div>
+                    <h3>1. Connect Roots</h3>
+                    <p>Click and <b>drag</b> between the glowing circles underground to build fungal bridges.</p>
+                </div>
+                <div class="tut-card">
+                    <div class="tut-icon">☀️</div>
+                    <h3>2. Feed Saplings</h3>
+                    <p><b>Mother Trees</b> (yellow nodes) send sugar to shaded <b>Saplings</b> (green nodes) so they grow up.</p>
+                </div>
+                <div class="tut-card">
+                    <div class="tut-icon">🛡️</div>
+                    <h3>3. Stop Beetles</h3>
+                    <p>When a tree turns <b>RED</b> from pests, connect it to healthy trees to send immunity signals!</p>
+                </div>
+            </div>
+
+            <div class="goal-banner">
+                🏆 <b>HOW TO WIN:</b> Grow <b>6 Mother Trees</b> at the same time before the forest collapses!
+            </div>
+
+            <button id="startBtn" class="primary-btn">START SIMULATION</button>
+        </div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <script src="audio.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
