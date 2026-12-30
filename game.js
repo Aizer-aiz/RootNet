@@ -12,12 +12,12 @@ resize();
 
 let gameRunning = false;
 let isPausedForHelp = false;
-let carbon = 120;
+let carbon = 220;
 let survivalTime = 0;
 let lastTime = 0;
 let spawnTimer = 0;
 let pestTimer = 0;
-const WIN_MOTHERS = 6;
+const WIN_MOTHERS = 5;
 
 let trees = new Array();
 let links = new Array();
